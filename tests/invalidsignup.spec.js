@@ -1,7 +1,7 @@
 import  {test, expect} from "@playwright/test";
 import validsignup from "../pages/validsignup.js";
 
-test('Signup', async({page}) =>
+test('@smoke Signup', async({page}) =>
 {
 await page.goto('https://www.demoblaze.com/');
 //await page.locator('#signin2').click();  //click on sign up button

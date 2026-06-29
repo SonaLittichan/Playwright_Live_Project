@@ -3,7 +3,7 @@ import validlogin from "../pages/validlogin.js"
 import parametrised from "../utils/parametrised.json";
 import credentials from "../utils/credentials.json";
 
-test('Login sucess', async({page}) =>
+test('@smoke Login sucess', async({page}) =>
 {
 await page.goto('https://www.demoblaze.com/');
 //await page.locator('#login2').click();
