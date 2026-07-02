@@ -1,6 +1,7 @@
 import  {test, expect} from "@playwright/test";
 import validsignup from "../pages/validsignup.js";
 
+
 test('@smoke Signup', async({page}) =>
 {
 await page.goto('https://www.demoblaze.com/');
